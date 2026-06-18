@@ -144,8 +144,6 @@ class Pomodoro:
             total = self.total_for_phase()
 
             while self.elapsed < total and not self.skip and not self.quit:
-                with self._lock:
-                    pass
                 self.render()
                 if not self.paused:
                     self.elapsed += 1
